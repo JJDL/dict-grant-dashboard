@@ -416,8 +416,12 @@ Reply first in 3 lines on where it stands, then help with the next step. One ste
 <li><a href="https://startup.gov.ph/register">Startup Philippines registration</a></li>
 <li>DICT SGF Secretariat: startupgrant@dict.gov.ph</li></ul></section>
 </main><script>
-document.querySelectorAll('button[data-copy]').forEach(function(b){b.addEventListener('click',function(){
-var id=b.getAttribute('data-copy'),pre=document.getElementById(id),m=document.getElementById('m-'+id.slice(2)),t=pre.textContent;
-function ok(){m.textContent='Copied'} function fb(){var r=document.createRange();r.selectNodeContents(pre);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(x){m.textContent='Select the text and copy it'}}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();});});
+function done(m,t){m.textContent=t}
+function showForCopy(pre,m){var d=pre.closest('details');if(d)d.open=true;var r=document.createRange();r.selectNodeContents(pre);var s=getSelection();s.removeAllRanges();s.addRange(r);pre.scrollIntoView({block:'center'});done(m,'The prompt is selected below. Long-press it and choose Copy.')}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('button[data-copy]');if(!b)return;
+var id=b.getAttribute('data-copy'),pre=document.getElementById(id),m=document.getElementById('m-'+id.slice(2)),t=pre.textContent,ok=false;done(m,'');
+try{var x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.cssText='position:fixed;top:0;left:0;opacity:0;pointer-events:none';document.body.appendChild(x);x.focus();x.select();x.setSelectionRange(0,t.length);ok=document.execCommand('copy');document.body.removeChild(x)}catch(e){ok=false}
+if(ok){done(m,'Copied. Paste it into your AI.');return}
+if(navigator.clipboard&&navigator.clipboard.writeText){var settled=false,tm=setTimeout(function(){if(!settled){settled=true;showForCopy(pre,m)}},1500);
+navigator.clipboard.writeText(t).then(function(){if(settled)return;settled=true;clearTimeout(tm);done(m,'Copied. Paste it into your AI.')},function(){if(settled)return;settled=true;clearTimeout(tm);showForCopy(pre,m)})}else showForCopy(pre,m)});
 </script></body></html>
