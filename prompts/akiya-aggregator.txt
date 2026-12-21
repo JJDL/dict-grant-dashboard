@@ -5,7 +5,7 @@ Help me prepare this project's DICT Startup Grant Fund (SGF) application. Use on
 - Equity-free. Track A up to PHP 500k (6 mo); Track B up to PHP 1M (18 mo, paid 40/20/20/20); Track C up to PHP 1.5M.
 - Track B/C: DTI or SEC registration and an active startup.gov.ph profile at submission. Track B scoring: prototype 25, MVP plan 20, market 20, go-to-market and pilots 20, execution and track record 15.
 - Papers: application form, portfolio (org chart, CVs), pitch deck, notarized affidavit, proposal on DICT form 4.2 (4 fixed milestones, Gantt, budget in 6 categories). Panel interview required.
-- DICT Secretariat, Dec 21: deadline Jan 4, 2027, 11:59 PM PHT (later submissions roll to the next round); a profile under validation is enough, with its reference number in the form; a standard DTI copy is fine online; a founder can be advisor or technical specialist on another startup's application if entities, products, budgets and deliverables are distinct.
+- DICT Secretariat, Dec 21: deadline Jan 4, 2027, 11:59 PM PHT, the real deadline (a late application goes to the next round, whose dates DICT has not announced; news reports give only this window, Nov 23 to Jan 4, with review Jan 8 to Feb 4); a profile under validation is enough, with its reference number in the form; a standard DTI copy is fine online; a founder can be advisor or technical specialist on another startup's application if entities, products, budgets and deliverables are distinct.
 - Sources: FAQ https://cms-cdn.e.gov.ph/DICT/pdf/SGF%20FAQs%20Caption%20for%20Posting_Copy.pdf | forms https://tinyurl.com/SGF-Application-Forms | guidelines https://tinyurl.com/SGFGuidelines | submit https://tinyurl.com/DICTSGF2026Application
 
 ## Project now
