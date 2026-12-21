@@ -4,7 +4,8 @@ Help me prepare this project's DICT Startup Grant Fund (SGF) application. Use on
 ## Grant rules
 - Equity-free. Track A up to PHP 500k (6 mo); Track B up to PHP 1M (18 mo, paid 40/20/20/20); Track C up to PHP 1.5M.
 - Track B/C: DTI or SEC registration and an active startup.gov.ph profile at submission. Track B scoring: prototype 25, MVP plan 20, market 20, go-to-market and pilots 20, execution and track record 15.
-- Papers: application form, portfolio (org chart, CVs), pitch deck, notarized affidavit, proposal on DICT form 4.2 (4 fixed milestones, Gantt, budget in 6 categories). Panel interview required. Window closes Jan 4, 2027 per news reports; confirm with DICT.
+- Papers: application form, portfolio (org chart, CVs), pitch deck, notarized affidavit, proposal on DICT form 4.2 (4 fixed milestones, Gantt, budget in 6 categories). Panel interview required.
+- DICT Secretariat, Dec 21: deadline Jan 4, 2027, 11:59 PM PHT (later submissions roll to the next round); a profile under validation is enough, with its reference number in the form; a standard DTI copy is fine online; a founder can be advisor or technical specialist on another startup's application if entities, products, budgets and deliverables are distinct.
 - Sources: FAQ https://cms-cdn.e.gov.ph/DICT/pdf/SGF%20FAQs%20Caption%20for%20Posting_Copy.pdf | forms https://tinyurl.com/SGF-Application-Forms | guidelines https://tinyurl.com/SGFGuidelines | submit https://tinyurl.com/DICTSGF2026Application
 
 ## Project now
@@ -26,7 +27,6 @@ Help me prepare this project's DICT Startup Grant Fund (SGF) application. Use on
 10. Application form and notarized affidavit [To do]
 
 ## Open steps (due)
-- Ask DICT whether one founder can be on more than one application (Dec 21)
 - Pick the project and the track (Dec 23)
 - Startup Philippines profile for each applying entity (Dec 23)
 - Pitch deck for the chosen project (Dec 28)
@@ -34,7 +34,7 @@ Help me prepare this project's DICT Startup Grant Fund (SGF) application. Use on
 - Track B grant proposal, Work and Financial Plan, market study (Dec 31)
 - Public evidence folder: demo video, test report, architecture diagram (Dec 31)
 - Gantt chart of activities, attached to the proposal (Dec 31)
-- Certified true copy of each applying entity's DTI registration (Jan 2)
+- Copy of each applying entity's DTI registration (Jan 2)
 - Application form (Jan 2)
 - Startup portfolio with org chart and team CVs (Jan 2)
 - Submit online (Jan 2)
