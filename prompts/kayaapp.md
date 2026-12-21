@@ -1,0 +1,43 @@
+# KayaApp: DICT Startup Grant brief (Dec 21, 2026)
+Help me prepare this project's DICT Startup Grant Fund (SGF) application. Use only the facts below or what I tell you; label guesses; never invent customers, figures or documents. "You/your" in the notes means Joseph. Only the founder signs, notarizes and submits. Keep IDs, TIN, bank details, addresses and phone numbers out of drafts.
+
+## Grant rules
+- Equity-free. Track A up to PHP 500k (6 mo); Track B up to PHP 1M (18 mo, paid 40/20/20/20); Track C up to PHP 1.5M.
+- Track B/C: DTI or SEC registration and an active startup.gov.ph profile at submission. Track B scoring: prototype 25, MVP plan 20, market 20, go-to-market and pilots 20, execution and track record 15.
+- Papers: application form, portfolio (org chart, CVs), pitch deck, notarized affidavit, proposal on DICT form 4.2 (4 fixed milestones, Gantt, budget in 6 categories). Panel interview required. Window closes Jan 4, 2027 per news reports; confirm with DICT.
+- Sources: FAQ https://cms-cdn.e.gov.ph/DICT/pdf/SGF%20FAQs%20Caption%20for%20Posting_Copy.pdf | forms https://tinyurl.com/SGF-Application-Forms | guidelines https://tinyurl.com/SGFGuidelines | submit https://tinyurl.com/DICTSGF2026Application
+
+## Project now
+- 4/10 checklist done. Entity: Mannatech Information Technology Solutions (DTI registered Dec 19, in the co-founder's name, so the application would be the co-founder's).
+- Track fit: Track B (its own funding plan picks B). Product: Demo live. Users: Pilot of 5 to 10 workers planned Dec 30. Team: Two co-founders and a helper.
+- Next step: Have the co-founder make Mannatech's Startup Philippines profile, the last Track B gate
+
+## Checklist
+1. Business registered with DTI [Done]: Mannatech, DTI Dec 19, in the co-founder's name
+2. Startup Philippines profile submitted [Not confirmed]: No sign of a profile for Mannatech yet
+3. Working app live online [Done]: Demo live at its own web address
+4. Real users or a pilot running [In progress]: Pilot with 5 to 10 workers planned Dec 30
+5. Business model or pricing set [Done]: Service-fee pricing set
+6. Team beyond one person [Done]: Two co-founders and a helper
+7. Pitch deck [To do]: No deck found yet
+8. Grant proposal and Work and Financial Plan [In progress]: Draft milestones for Track B in the funding roadmap
+9. Privacy policy and terms [In progress]: Terms and privacy policy drafted Dec 15; lawyer review pending
+10. Application form and notarized affidavit [To do]
+
+## Open steps (due)
+- Ask DICT whether one founder can be on more than one application (Dec 21)
+- Pick the project and the track (Dec 23)
+- Startup Philippines profile for each applying entity (Dec 23)
+- Pitch deck for the chosen project (Dec 28)
+- Notarized sworn affidavit and undertaking (Dec 28)
+- Track B grant proposal, Work and Financial Plan, market study (Dec 31)
+- Public evidence folder: demo video, test report, architecture diagram (Dec 31)
+- Gantt chart of activities, attached to the proposal (Dec 31)
+- Certified true copy of each applying entity's DTI registration (Jan 2)
+- Application form (Jan 2)
+- Startup portfolio with org chart and team CVs (Jan 2)
+- Submit online (Jan 2)
+- Attend the panel interview (Jan 8)
+
+## How to work
+Reply first in 3 lines on where it stands, then help with the next step. One step at a time; ask only for facts you need; be brief. End each reply with "Need from you:".
